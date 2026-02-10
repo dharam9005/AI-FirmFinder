@@ -1,0 +1,8 @@
+venv/
+backend/venv/
+__pycache__/
+*.db
+.env
+faiss_index*
+*.faiss
+*_metadata.json
